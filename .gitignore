@@ -221,3 +221,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ---------------------------------------------------------------------------
+# BOSCH_Forecast project data
+# ---------------------------------------------------------------------------
+
+# Raw competition files are local-only (several GiB). Intermediate and
+# processed copies are rebuildable and are not versioned either.
+/data/raw/
+/data/interim/
+/data/processed/
+
+# Rebuildable feature caches. Feature definitions belong in src/ and the
+# feature catalog belongs with the manifests/results, not in this directory.
+/features/cache/
+
+# Local exports and scratch files
+/local/
+*.tmp
